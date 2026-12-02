@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "mineraculous:macaron_from_oven_cooking"
+        "recipe": "mineraculous:baked_macaron_from_smoking"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "mineraculous:macaron_from_oven_cooking"
+      "mineraculous:baked_macaron_from_smoking"
     ]
   }
 }

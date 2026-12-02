@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-25T21:13:29.818220373	Loot Tables
+// 1.21.1	2026-12-02T21:02:49.934139583	Loot Tables
 441f72eb1ae6ff86aae63d14046c3a82b05ac189 data/minecraft/loot_table/gameplay/lucky_charm/entity/elder_guardian.json
 2dc521cc45e28f303fe3347ccce8495adb885241 data/minecraft/loot_table/gameplay/lucky_charm/entity/ender_dragon.json
 011c0bb9590bb9204616ce736f21dcacc33d64ce data/minecraft/loot_table/gameplay/lucky_charm/entity/raiders.json
@@ -51,7 +51,7 @@ f1b76a1f10d9034a7ad29d5850a1114de9cb6b8a data/mineraculous/loot_table/blocks/wax
 6e9e056ff1790ced2891dd60214276bd0da25d23 data/mineraculous/loot_table/blocks/waxed_ripened_cheese_block.json
 8de336dbc3ab23577f80c58a96fd50bb94155fdd data/mineraculous/loot_table/blocks/waxed_time_honored_camembert_block.json
 14aebf5ec66c2fb01b85d9a8d6df5234e559367c data/mineraculous/loot_table/blocks/waxed_time_honored_cheese_block.json
-f1dda7d54c4d2089af00449667ee5ddcdded76f1 data/mineraculous/loot_table/gameplay/hero_of_the_village/baker_gift.json
+174ce323a4d32964f76f5c4df41861482c13a8b5 data/mineraculous/loot_table/gameplay/hero_of_the_village/baker_gift.json
 d8408679f9e36e775487b6f70775694ba2b27b18 data/mineraculous/loot_table/gameplay/hero_of_the_village/fromager_gift.json
 863453af7aff5591cfbbcb94865bea02d14a8714 data/mineraculous/loot_table/gameplay/lucky_charm/generic.json
 3b8311f4ef79b845718426fc29232d4fd198554f data/mineraculous/loot_table/gameplay/lucky_charm/miraculous/cat.json

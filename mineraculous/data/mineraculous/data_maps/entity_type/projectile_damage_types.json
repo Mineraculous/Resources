@@ -1,0 +1,40 @@
+{
+  "values": {
+    "#minecraft:arrows": {
+      "damage_type": "minecraft:arrow"
+    },
+    "minecraft:breeze_wind_charge": {
+      "damage_type": "minecraft:wind_charge"
+    },
+    "minecraft:dragon_fireball": {
+      "damage_type": "minecraft:fireball"
+    },
+    "minecraft:fireball": {
+      "damage_type": "minecraft:fireball"
+    },
+    "minecraft:firework_rocket": {
+      "damage_type": "minecraft:fireworks"
+    },
+    "minecraft:llama_spit": {
+      "damage_type": "minecraft:spit"
+    },
+    "minecraft:small_fireball": {
+      "damage_type": "minecraft:fireball"
+    },
+    "minecraft:trident": {
+      "damage_type": "minecraft:trident"
+    },
+    "minecraft:wind_charge": {
+      "damage_type": "minecraft:wind_charge"
+    },
+    "minecraft:wither_skull": {
+      "damage_type": "minecraft:wither_skull"
+    },
+    "mineraculous:thrown_butterfly_cane": {
+      "damage_type": "minecraft:trident"
+    },
+    "mineraculous:thrown_cat_staff": {
+      "damage_type": "minecraft:trident"
+    }
+  }
+}

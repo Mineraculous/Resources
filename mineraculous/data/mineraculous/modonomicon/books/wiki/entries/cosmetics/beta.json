@@ -17,10 +17,10 @@
         "type": "modonomicon:none"
       },
       "images": [
-        "mineraculous:textures/modonomicon/wiki/cosmetics/beta/season_1.png"
+        "mineraculous:textures/modonomicon/wiki/cosmetics/beta/derby_hat.png"
       ],
-      "text": "book.mineraculous.wiki.cosmetics.beta.season_1.text",
-      "title": "book.mineraculous.wiki.cosmetics.beta.season_1.title",
+      "text": "book.mineraculous.wiki.cosmetics.beta.derby_hat.text",
+      "title": "book.mineraculous.wiki.cosmetics.beta.derby_hat.title",
       "use_legacy_rendering": false
     },
     {

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "mineraculous:item/macaron"
+    "layer0": "mineraculous:item/baked_macaron"
   }
 }

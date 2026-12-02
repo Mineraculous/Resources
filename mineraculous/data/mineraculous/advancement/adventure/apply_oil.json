@@ -1,13 +1,13 @@
 {
   "parent": "minecraft:adventure/root",
   "criteria": {
-    "apply_oil": {
+    "use_oil": {
       "conditions": {
         "item": {
           "items": "mineraculous:oil"
         }
       },
-      "trigger": "minecraft:player_interacted_with_entity"
+      "trigger": "minecraft:item_durability_changed"
     }
   },
   "display": {
@@ -24,7 +24,7 @@
   },
   "requirements": [
     [
-      "apply_oil"
+      "use_oil"
     ]
   ],
   "sends_telemetry_event": true

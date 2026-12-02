@@ -4,6 +4,10 @@
       "actions": [
         {
           "type": "mineraculous:summon_target_dependent_lucky_charm",
+          "burst_particle": "burst_particle",
+          "flash_particle": "flash_particle",
+          "primary_particle": "primary_particle",
+          "secondary_particle": "secondary_particle",
           "start_sound": "start_sound"
         }
       ]
@@ -22,6 +26,33 @@
     }
   ],
   "customization_setting_definitions": {
+    "burst_particle": {
+      "type": "mineraculous:particle",
+      "default_value": {
+        "type": "mineraculous:sparkle",
+        "scale": 0.5
+      },
+      "optional": true
+    },
+    "flash_particle": {
+      "type": "mineraculous:particle",
+      "default_value": {
+        "type": "mineraculous:lucky_charm_flash"
+      },
+      "optional": true
+    },
+    "primary_particle": {
+      "type": "mineraculous:particle",
+      "default_value": {
+        "type": "mineraculous:lucky_charm_ladybug"
+      }
+    },
+    "secondary_particle": {
+      "type": "mineraculous:particle",
+      "default_value": {
+        "type": "mineraculous:lucky_charm_orb"
+      }
+    },
     "start_sound": {
       "type": "mineraculous:sound",
       "default_value": "mineraculous:lucky_charm_activate",

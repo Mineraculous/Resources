@@ -11,16 +11,6 @@
       }
     },
     {
-      "condition": "minecraft:inverted",
-      "term": {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "type": "#mineraculous:cataclysm_immune"
-        }
-      }
-    },
-    {
       "condition": "minecraft:damage_source_properties",
       "predicate": {}
     }

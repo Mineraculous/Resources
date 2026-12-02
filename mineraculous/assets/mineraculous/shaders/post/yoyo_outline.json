@@ -1,0 +1,23 @@
+{
+  "targets": [
+    "mask",
+    "outline"
+  ],
+  "passes": [
+    {
+      "name": "mineraculous:yoyo_outline",
+      "intarget": "mask",
+      "outtarget": "outline",
+      "auxtargets": [
+        {
+          "name": "MaskDepthSampler",
+          "id": "mask:depth"
+        },
+        {
+          "name": "SceneDepthSampler",
+          "id": "minecraft:main:depth"
+        }
+      ]
+    }
+  ]
+}

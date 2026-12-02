@@ -6,9 +6,7 @@
         "items": [
           {
             "predicates": {
-              "mineraculous:lucky_charm": {
-                "self": false
-              }
+              "mineraculous:lucky_charm": {}
             }
           }
         ]

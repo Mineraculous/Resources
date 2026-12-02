@@ -1,9 +1,9 @@
 {
-	"format_version": "1.21.20",
+	"format_version": "1.12.0",
 	"minecraft:geometry": [
 		{
 			"description": {
-				"identifier": "geometry.butterfly_cane",
+				"identifier": "geometry.butterfly_cane_phone",
 				"texture_width": 16,
 				"texture_height": 16,
 				"visible_bounds_width": 3,

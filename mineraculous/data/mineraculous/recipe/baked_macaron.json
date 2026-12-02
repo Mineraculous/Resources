@@ -1,10 +1,10 @@
 {
-  "type": "mineraculous:smoking_transmute",
+  "type": "mineraculous:smelting_transmute",
   "category": "food",
-  "cookingtime": 100,
+  "cookingtime": 200,
   "experience": 0.35,
   "ingredient": {
     "item": "mineraculous:raw_macaron"
   },
-  "result": "mineraculous:macaron"
+  "result": "mineraculous:baked_macaron"
 }

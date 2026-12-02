@@ -1,5 +1,5 @@
-// 1.21.1	2026-11-25T21:13:29.82644903	Tags for minecraft:item mod id mineraculous
-7f8703837eb2d43d41bc5cb0555ef16d4ead82a6 data/c/tags/item/foods.json
+// 1.21.1	2026-12-02T21:02:49.937758222	Tags for minecraft:item mod id mineraculous
+f544e6f9b4eb013ea267ecf3fa2babf143054403 data/c/tags/item/foods.json
 04982b4d1b1715548bbcdaa9a8c5fe01900231c9 data/c/tags/item/foods/cheese_blocks.json
 b3d43efa638a7890e06f061b15a3a67d7d01bc4f data/c/tags/item/foods/cheeses.json
 601369c3c51c70878de58b63660af2766f5b714a data/c/tags/item/foods/edible_when_placed.json
@@ -34,6 +34,8 @@ bf3fa6da02889e99791bac3ff3bd4303166973cb data/minecraft/tags/item/saplings.json
 6d3d9a3acdb775617c8cb0ad86e676ae9bc99298 data/minecraft/tags/item/swords.json
 210f69488a89deed2b862f2096b2f3b910c54aa2 data/minecraft/tags/item/tall_flowers.json
 0a018fbd1ee308df2f99156ca021ea6fcba9aca8 data/minecraft/tags/item/trim_templates.json
+ffffdb6b438fe52f21e15757a2c0dc37aeb7b493 data/minecraft/tags/item/trimmable_armor.json
+dabb3959c3579fd8646129230cf80fc8c3700919 data/minecraft/tags/item/untrimmable_armor.json
 9e423e3f1345ce2a4503eff074c8c39fa9c5c92b data/minecraft/tags/item/wooden_buttons.json
 5a180c4fc04d1b14a43738dc4a4272b6ce3edc67 data/minecraft/tags/item/wooden_doors.json
 cd070276ab8d90858d0cb87245f00973c0cb12c6 data/minecraft/tags/item/wooden_fences.json
@@ -58,11 +60,12 @@ f17aaab0b2d1eb5bbda6977a231f374693e23536 data/mineraculous/tags/item/kwami_prefe
 0bdc999a7f653eecbb3c513a0baf1b963a2587ab data/mineraculous/tags/item/kwami_preferred_foods/ladybug.json
 210f69488a89deed2b862f2096b2f3b910c54aa2 data/mineraculous/tags/item/kwami_treats/butterfly.json
 fceebc45f97d3b4258025a00b8024d1cdd2ed748 data/mineraculous/tags/item/kwami_treats/cat.json
-2718a155a42faf4fa15f1900e16274a7f6f029c7 data/mineraculous/tags/item/kwami_treats/ladybug.json
+f2aad45e51d9d30037ec62dc4724590bfd1beae4 data/mineraculous/tags/item/kwami_treats/ladybug.json
 cc5d0e36f8ac539ad271c4da9f3be09bff6179c2 data/mineraculous/tags/item/lucky_charm_shader_immune.json
 9d7145879a9dbb9df075019042b3503a8ee17bb8 data/mineraculous/tags/item/lucky_charms/generic.json
 e6e6dcf50e2f3462b958afa5b238486c7a1e3764 data/mineraculous/tags/item/lucky_charms/shooting_projectiles.json
 c94779daab7c65e5caa8e8b13fa8d447e5b3f169 data/mineraculous/tags/item/lucky_charms/warden_distractors.json
 30e4228e54a0431e873df23ac16d2aba5f13c736 data/mineraculous/tags/item/miraculous_transformers.json
+2063c8cd1d69c2e494d153ae1297b3cbff39e61f data/mineraculous/tags/item/strong_blockers.json
 eabbcdca58d5ff070996dc2545d18736df60b071 data/mineraculous/tags/item/tough.json
-3e636a94901859d2839fc1494d16ef82c12e8fd1 reports/tags/minecraft/item.json
+12b12752ad18d79bcb12821cd101ef93f51361e4 reports/tags/minecraft/item.json

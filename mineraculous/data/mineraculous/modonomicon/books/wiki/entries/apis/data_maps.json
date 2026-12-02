@@ -52,6 +52,17 @@
       "text": "book.mineraculous.wiki.apis.data_maps.ageables.text",
       "title": "book.mineraculous.wiki.apis.data_maps.ageables.title",
       "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.mineraculous.wiki.apis.data_maps.projectile_damage_types.text",
+      "title": "book.mineraculous.wiki.apis.data_maps.projectile_damage_types.title",
+      "use_markdown_in_title": false
     }
   ],
   "show_when_any_parent_unlocked": false,

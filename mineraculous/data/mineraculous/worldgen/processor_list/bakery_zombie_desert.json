@@ -8,7 +8,7 @@
       },
       "processor_type": "mineraculous:framed_item_dye",
       "valid_items": {
-        "items": "mineraculous:macaron"
+        "items": "mineraculous:baked_macaron"
       }
     },
     {

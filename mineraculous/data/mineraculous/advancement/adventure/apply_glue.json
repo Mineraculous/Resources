@@ -1,13 +1,13 @@
 {
   "parent": "minecraft:adventure/root",
   "criteria": {
-    "apply_glue": {
+    "use_glue": {
       "conditions": {
         "item": {
           "items": "mineraculous:glue"
         }
       },
-      "trigger": "minecraft:player_interacted_with_entity"
+      "trigger": "minecraft:item_durability_changed"
     }
   },
   "display": {
@@ -24,7 +24,7 @@
   },
   "requirements": [
     [
-      "apply_glue"
+      "use_glue"
     ]
   ],
   "sends_telemetry_event": true
