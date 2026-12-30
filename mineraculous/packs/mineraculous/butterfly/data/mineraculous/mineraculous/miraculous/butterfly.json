@@ -1,0 +1,35 @@
+{
+  "active_ability": "mineraculous:kamikotization",
+  "curios_slot_source": {
+    "identifier": "brooch"
+  },
+  "customization_setting_definitions": {
+    "face_mask_texture": {
+      "type": "mineraculous:resource_location",
+      "default_value": "mineraculous:textures/entity/player/face_mask/butterfly/default.png"
+    },
+    "shader": {
+      "type": "mineraculous:resource_location",
+      "default_value": "mineraculous:shaders/post/kamiko.json"
+    }
+  },
+  "customization_settings": {
+    "mineraculous:transform_sound": "mineraculous:butterfly_transform"
+  },
+  "palette": {
+    "primary": "#641D9A",
+    "secondary": "#20162C",
+    "tertiary": "#9D08F9"
+  },
+  "passive_abilities": [
+    "mineraculous:kamiko_control",
+    "mineraculous:kamikotized_communication"
+  ],
+  "tool": {
+    "id": "mineraculous:butterfly_cane"
+  },
+  "tool_slot_source": {
+    "type": "mineraculous:equipment",
+    "slots": "mainhand"
+  }
+}

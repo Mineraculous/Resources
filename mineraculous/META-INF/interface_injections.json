@@ -2,16 +2,10 @@
   "net/minecraft/world/entity/Entity": [
     "dev/thomasglasser/mineraculous/api/world/inventory/slot/holder/InventorySlotHolder"
   ],
+  "net/minecraft/world/entity/player/Player": [
+    "dev/thomasglasser/mineraculous/impl/world/entity/player/PlayerLeashable"
+  ],
   "net/minecraft/world/level/block/entity/BlockEntity": [
     "dev/thomasglasser/mineraculous/api/world/inventory/slot/holder/InventorySlotHolder"
-  ],
-  "net/minecraft/client/gui/screens/packs/PackSelectionModel$Entry": [
-    "dev/thomasglasser/mineraculous/impl/server/packs/repository/MineraculousPackCompatibilityHolder"
-  ],
-  "net/minecraft/server/packs/repository/Pack$Metadata": [
-    "dev/thomasglasser/mineraculous/impl/server/packs/repository/MineraculousPackCompatibilityHolder"
-  ],
-  "net/minecraft/client/gui/screens/packs/PackSelectionModel$EntryBase": [
-    "dev/thomasglasser/mineraculous/impl/server/packs/repository/MineraculousPackCompatibilityHolder"
   ]
 }

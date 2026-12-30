@@ -108,6 +108,12 @@
     ],
     "subtitle": "subtitles.miraculous.cat.transform"
   },
+  "miraculous.generic.charge": {
+    "sounds": [
+      "mineraculous:miraculous/generic/charge"
+    ],
+    "subtitle": "subtitles.miraculous.generic.charge"
+  },
   "miraculous.generic.detransform": {
     "sounds": [
       "mineraculous:miraculous/generic/detransform"

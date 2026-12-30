@@ -35,8 +35,13 @@
 					]
 				},
 				{
-					"name": "front",
+					"name": "tail",
 					"parent": "body",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "front",
+					"parent": "tail",
 					"pivot": [0, 1.35, -1.5],
 					"cubes": [
 						{
@@ -55,7 +60,7 @@
 				},
 				{
 					"name": "middle",
-					"parent": "body",
+					"parent": "tail",
 					"pivot": [0, 1.15, 1.5],
 					"cubes": [
 						{
@@ -74,7 +79,7 @@
 				},
 				{
 					"name": "back",
-					"parent": "body",
+					"parent": "tail",
 					"pivot": [0, 0.9, 4.5],
 					"cubes": [
 						{

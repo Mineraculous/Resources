@@ -5,9 +5,6 @@
   "description": "book.mineraculous.wiki.apis.advancement_triggers.description",
   "hide_while_locked": false,
   "icon": {
-    "components": {
-      "mineraculous:miraculous": "mineraculous:butterfly"
-    },
     "item": "mineraculous:miraculous"
   },
   "name": "book.mineraculous.wiki.apis.advancement_triggers.name",

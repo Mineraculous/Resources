@@ -1,5 +1,5 @@
-// 1.21.1	2026-12-02T21:02:49.935161779	Books: mineraculous
-e5d3c3009f75719a06483fe31cf045ceac5bf73b data/mineraculous/modonomicon/books/wiki/book.json
+// 1.21.1	2026-12-30T23:40:55.932000873	Books: mineraculous
+c343d5c6047c105f549328eaae409adf8f1f916b data/mineraculous/modonomicon/books/wiki/book.json
 13f4f5c11b7a22bce1b97ccb863ca68cfddb2177 data/mineraculous/modonomicon/books/wiki/categories/apis.json
 427b002f1b668c606e0b2d4918fdfaacf8be6c10 data/mineraculous/modonomicon/books/wiki/categories/cosmetics.json
 e8cb78fdfc3069723a67a5cad66fe3d055cfae66 data/mineraculous/modonomicon/books/wiki/categories/decorations.json
@@ -11,18 +11,18 @@ d6ed9db97b7ad3b6a5202b158e917e158d4da1c3 data/mineraculous/modonomicon/books/wik
 d738ed979b4f062b17c4335d4a9868d9dc7ded9e data/mineraculous/modonomicon/books/wiki/categories/item_stealing_and_breaking.json
 92be96e46e7f1e906df6797adc045b4be06b7a51 data/mineraculous/modonomicon/books/wiki/categories/items.json
 45bdeface00a9100e5ba060654c8e0738a5bfe8b data/mineraculous/modonomicon/books/wiki/categories/kamikotizations.json
-696e8faeeb75b92ffc5aebd8aad40125a613b796 data/mineraculous/modonomicon/books/wiki/categories/miraculouses.json
+7cb83f7bad7a944f278c3d818ae147ccb41e544b data/mineraculous/modonomicon/books/wiki/categories/miraculouses.json
 d9480a204963717946a1e944825895eb5fa55b5c data/mineraculous/modonomicon/books/wiki/categories/support.json
 98979275ff431e7b3094f73e47432112f1b62aca data/mineraculous/modonomicon/books/wiki/entries/apis/abilities.json
-74e1ca0e8896397796a604f8aa95279e3bb62c47 data/mineraculous/modonomicon/books/wiki/entries/apis/advancement_triggers.json
+18d7c799995c0bd26088328e7e6b7495d15d2b14 data/mineraculous/modonomicon/books/wiki/entries/apis/advancement_triggers.json
 439ce224c7354fbffbd687da6deb39db9dce6527 data/mineraculous/modonomicon/books/wiki/entries/apis/butterfly_variants.json
 f2c2b6cec38b082264e628c11beec510f29d1b40 data/mineraculous/modonomicon/books/wiki/entries/apis/data_maps.json
 a186b4604677fc1ef3683e3bdfa5ce56283d5a75 data/mineraculous/modonomicon/books/wiki/entries/apis/kamikotizations.json
 c3a6b6f7dc870201f6ca754d915493cc36cbc041 data/mineraculous/modonomicon/books/wiki/entries/apis/looks.json
 fdb8b2428fb9fb276766b51d8186b5824dda2c16 data/mineraculous/modonomicon/books/wiki/entries/apis/loot.json
-dbece88e96b4d82c11bb771a40bf413f2fd5da45 data/mineraculous/modonomicon/books/wiki/entries/apis/miraculouses.json
+1beec58afdda5dcd5d53803affad47af2fcd14c3 data/mineraculous/modonomicon/books/wiki/entries/apis/miraculouses.json
 bc53e5dd9c1d5d11841debaaa87414699cb01782 data/mineraculous/modonomicon/books/wiki/entries/apis/recipe_serializers.json
-9ee63da3143118cb44fb6caa57cb24cb949b815a data/mineraculous/modonomicon/books/wiki/entries/apis/tags.json
+bc9da2bd5b35adf82cac96d6381d6aff0ce58b0a data/mineraculous/modonomicon/books/wiki/entries/apis/tags.json
 2da8d4d29c7d007c537eda1f1faaddd6ced918bb data/mineraculous/modonomicon/books/wiki/entries/cosmetics/beta.json
 50f04aac9d59340ef4dfffb928e5c236652f7494 data/mineraculous/modonomicon/books/wiki/entries/cosmetics/dev.json
 75313c9de39de966945752a922c68d8a54964bd3 data/mineraculous/modonomicon/books/wiki/entries/cosmetics/marketing.json
@@ -34,8 +34,7 @@ d769db76391301a1bfb1395ef1333a43bc2e643d data/mineraculous/modonomicon/books/wik
 74c36942061560301c78b5dde3fb2c6f8740a7e0 data/mineraculous/modonomicon/books/wiki/entries/dependencies/jei.json
 01c80aaa0b5f49f321b605ecf57a6ecd5e9f51a1 data/mineraculous/modonomicon/books/wiki/entries/dependencies/modonomicon.json
 c4a84ff16a8ccf3fdbb292ebc1438f026fa7d605 data/mineraculous/modonomicon/books/wiki/entries/dependencies/voice_chat.json
-23af09e1a51096a0aa4d076d911157ac0099ba5a data/mineraculous/modonomicon/books/wiki/entries/expansions/akumatization.json
-ef08fd9e5ae65bbcffa94f5b350eb1437f22e71b data/mineraculous/modonomicon/books/wiki/entries/expansions/kamikotizations.json
+98894e2538534ba29d4bcb8b3ddddc3905bd47dd data/mineraculous/modonomicon/books/wiki/entries/expansions/kamikotizations.json
 8ec01e57bf33548f6c375e39acef0602a9fb745d data/mineraculous/modonomicon/books/wiki/entries/flora_and_fauna/butterflies.json
 f9b1ba87f1157e993ce94b468c09869dc8419464 data/mineraculous/modonomicon/books/wiki/entries/flora_and_fauna/flowers.json
 3a2bfd02a04c804d4af979b9e1a7f87502ce3930 data/mineraculous/modonomicon/books/wiki/entries/flora_and_fauna/trees.json
@@ -53,12 +52,9 @@ ff40cf9401889f9f9d7f21c52a878a1aac6733cd data/mineraculous/modonomicon/books/wik
 491d10359c9614388e81e09a84c8ea96de92f274 data/mineraculous/modonomicon/books/wiki/entries/items/misc.json
 dbc377de41d245236a0e138e742cf5091055d144 data/mineraculous/modonomicon/books/wiki/entries/items/utility.json
 8368b3cad56c73a1864174796592b86ea7f6eb03 data/mineraculous/modonomicon/books/wiki/entries/kamikotizations/kamikotizations_general.json
-991fea2881d8a06e7390c6c142a1d36f36dc6782 data/mineraculous/modonomicon/books/wiki/entries/miraculouses/butterfly.json
-5e95853b6262f761bd1c0209d35d77cc41bc7c6c data/mineraculous/modonomicon/books/wiki/entries/miraculouses/cat.json
 f928a1aeaaf80e6b066162462d44826d33061e71 data/mineraculous/modonomicon/books/wiki/entries/miraculouses/command.json
-205cdba61bb9ec436bcb0380df0534dee597198f data/mineraculous/modonomicon/books/wiki/entries/miraculouses/general.json
-aa211423f15c2261b662e78a31fa60ffa2714f13 data/mineraculous/modonomicon/books/wiki/entries/miraculouses/kwamis.json
-c084267d3fa7e0d6c095033750479d66c6c26738 data/mineraculous/modonomicon/books/wiki/entries/miraculouses/ladybug.json
+39a5bf76ff09a5d1d6f6c842fb943a6ddc5f6d60 data/mineraculous/modonomicon/books/wiki/entries/miraculouses/general.json
+7f9ca64b021e8ce790f3ac7744b0b5f5c3f0b07a data/mineraculous/modonomicon/books/wiki/entries/miraculouses/kwamis.json
 debefbc02400c9c1d975419539421716178f7cdf data/mineraculous/modonomicon/books/wiki/entries/support/contact.json
 0bae3761c601e7180ddf8d4a43b99e12065227e2 data/mineraculous/modonomicon/books/wiki/entries/support/mod_pages.json
 983d522de5bdca7625222a8ce76579f6778a8214 data/mineraculous/modonomicon/books/wiki/entries/support/wiki.json

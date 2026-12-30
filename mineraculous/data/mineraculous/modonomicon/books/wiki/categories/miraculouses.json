@@ -8,9 +8,6 @@
   "display_mode": "index",
   "entry_textures": "modonomicon:textures/gui/entry_textures.png",
   "icon": {
-    "components": {
-      "mineraculous:miraculous": "mineraculous:ladybug"
-    },
     "item": "mineraculous:miraculous"
   },
   "max_scroll_x": 512,

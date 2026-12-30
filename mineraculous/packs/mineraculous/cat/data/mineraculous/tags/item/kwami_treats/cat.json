@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#mineraculous:camembert",
+      "required": false
+    },
+    {
+      "id": "#mineraculous:camembert_blocks",
+      "required": false
+    }
+  ]
+}

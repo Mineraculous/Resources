@@ -1,0 +1,28 @@
+{
+  "active_ability": {
+    "ability": "mineraculous:cataclysm",
+    "continuous_ticks": 20
+  },
+  "curios_slot_source": {
+    "identifier": "ring"
+  },
+  "customization_settings": {
+    "mineraculous:transform_sound": "mineraculous:cat_transform"
+  },
+  "palette": {
+    "primary": "#C6F800",
+    "secondary": "#010101",
+    "tertiary": "#30EB00"
+  },
+  "passive_abilities": [
+    "mineraculous:cat_vision",
+    "mineraculous:passive_unluck"
+  ],
+  "tool": {
+    "id": "mineraculous:cat_staff"
+  },
+  "tool_slot_source": {
+    "type": "mineraculous:curios",
+    "identifier": "belt"
+  }
+}

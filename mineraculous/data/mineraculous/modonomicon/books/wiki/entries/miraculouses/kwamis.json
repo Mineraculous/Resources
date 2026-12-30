@@ -5,9 +5,6 @@
   "description": "book.mineraculous.wiki.miraculouses.kwamis.description",
   "hide_while_locked": false,
   "icon": {
-    "components": {
-      "mineraculous:miraculous": "mineraculous:cat"
-    },
     "item": "mineraculous:kwami"
   },
   "name": "book.mineraculous.wiki.miraculouses.kwamis.name",
@@ -61,16 +58,6 @@
         "type": "modonomicon:none"
       },
       "item": {
-        "components": {
-          "mineraculous:kwami_data": {
-            "foods": {
-              "default_eat_ticks": 1,
-              "preferred_foods": "#mineraculous:kwami_preferred_foods/ladybug",
-              "treats": "#mineraculous:kwami_treats/ladybug"
-            }
-          },
-          "mineraculous:miraculous": "mineraculous:ladybug"
-        },
         "count": 1,
         "item": "mineraculous:kwami"
       },
@@ -85,10 +72,10 @@
         "type": "modonomicon:none"
       },
       "images": [
-        "mineraculous:textures/modonomicon/wiki/miraculouses/kwamis/kwami_control.png"
+        "mineraculous:textures/modonomicon/wiki/miraculouses/kwamis/kwami_rules.png"
       ],
-      "text": "book.mineraculous.wiki.miraculouses.kwamis.kwami_control.text",
-      "title": "book.mineraculous.wiki.miraculouses.kwamis.kwami_control.title",
+      "text": "book.mineraculous.wiki.miraculouses.kwamis.kwami_rules.text",
+      "title": "book.mineraculous.wiki.miraculouses.kwamis.kwami_rules.title",
       "use_legacy_rendering": false
     },
     {

@@ -53,7 +53,5 @@
   "minecraft:gameplay/lucky_charm/entity/raiders",
   "minecraft:gameplay/lucky_charm/entity/warden",
   "minecraft:gameplay/lucky_charm/entity/wither",
-  "mineraculous:gameplay/lucky_charm/generic",
-  "mineraculous:gameplay/lucky_charm/miraculous/cat",
-  "mineraculous:gameplay/lucky_charm/miraculous/ladybug"
+  "mineraculous:gameplay/lucky_charm/generic"
 ]

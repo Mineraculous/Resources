@@ -1,0 +1,11 @@
+{
+  "vertex": "blit_screen",
+  "fragment": "mineraculous:layered_screen",
+  "samplers": [
+    { "name": "DiffuseSampler" },
+    { "name": "SceneDepthSampler" }
+  ],
+  "uniforms": [
+    { "name": "EffectDepth", "type": "float", "count": 1, "values": [ 1.0 ] }
+  ]
+}

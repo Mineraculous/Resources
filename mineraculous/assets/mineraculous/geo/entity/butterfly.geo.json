@@ -3,7 +3,7 @@
 	"minecraft:geometry": [
 		{
 			"description": {
-				"identifier": "geometry.unknown",
+				"identifier": "geometry.butterfly",
 				"texture_width": 16,
 				"texture_height": 16,
 				"visible_bounds_width": 4,
@@ -29,14 +29,9 @@
 						},
 						{
 							"origin": [-1.5, 1, -8],
-							"size": [3, 0.001, 3],
+							"size": [3, 0, 3],
 							"uv": {
-								"north": {"uv": [24, 26], "uv_size": [2, 0]},
-								"east": {"uv": [22, 26], "uv_size": [2, 0]},
-								"south": {"uv": [28, 26], "uv_size": [2, 0]},
-								"west": {"uv": [26, 26], "uv_size": [2, 0]},
-								"up": {"uv": [3, 3], "uv_size": [-3, -3]},
-								"down": {"uv": [16, 16], "uv_size": [-3, -3]}
+								"up": {"uv": [3, 3], "uv_size": [-3, -3]}
 							}
 						}
 					]
@@ -48,14 +43,9 @@
 					"cubes": [
 						{
 							"origin": [-21, 1, -13],
-							"size": [20, 0.005, 24],
+							"size": [20, 0, 24],
 							"uv": {
-								"north": {"uv": [12, 24], "uv_size": [10, 0]},
-								"east": {"uv": [0, 24], "uv_size": [12, 0]},
-								"south": {"uv": [34, 24], "uv_size": [10, 0]},
-								"west": {"uv": [22, 24], "uv_size": [12, 0]},
-								"up": {"uv": [6, 12], "uv_size": [10, -12]},
-								"down": {"uv": [6, 0], "uv_size": [10, 12]}
+								"up": {"uv": [6, 12], "uv_size": [10, -12]}
 							}
 						}
 					]
@@ -67,14 +57,9 @@
 					"cubes": [
 						{
 							"origin": [1, 1, -13],
-							"size": [20, 0.005, 24],
+							"size": [20, 0, 24],
 							"uv": {
-								"north": {"uv": [12, 12], "uv_size": [10, 0]},
-								"east": {"uv": [0, 12], "uv_size": [12, 0]},
-								"south": {"uv": [34, 12], "uv_size": [10, 0]},
-								"west": {"uv": [22, 12], "uv_size": [12, 0]},
-								"up": {"uv": [16, 12], "uv_size": [-10, -12]},
-								"down": {"uv": [16, 0], "uv_size": [-10, 12]}
+								"up": {"uv": [16, 12], "uv_size": [-10, -12]}
 							}
 						}
 					]

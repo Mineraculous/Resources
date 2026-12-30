@@ -1,5 +1,9 @@
 [
+  "mineraculous:absorbed_by_blockers",
   "c:butterflies",
+  "mineraculous:bypasses_blockers",
   "mineraculous:ladybug_yoyo_extended_range",
+  "mineraculous:supported_by_fluids",
+  "mineraculous:takes_block_recolor",
   "mineraculous:teleports_with_owner"
 ]

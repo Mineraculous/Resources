@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#c:foods/cheeses",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cheese_blocks",
+      "required": false
+    }
+  ]
+}

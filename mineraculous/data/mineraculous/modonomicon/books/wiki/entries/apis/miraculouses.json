@@ -5,9 +5,6 @@
   "description": "book.mineraculous.wiki.apis.miraculouses.description",
   "hide_while_locked": false,
   "icon": {
-    "components": {
-      "mineraculous:miraculous": "mineraculous:cat"
-    },
     "item": "mineraculous:miraculous"
   },
   "name": "book.mineraculous.wiki.apis.miraculouses.name",
@@ -32,6 +29,17 @@
       "show_title_separator": true,
       "text": "book.mineraculous.wiki.apis.miraculouses.guide.text",
       "title": "book.mineraculous.wiki.apis.miraculouses.guide.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.mineraculous.wiki.apis.miraculouses.packs.text",
+      "title": "book.mineraculous.wiki.apis.miraculouses.packs.title",
       "use_markdown_in_title": false
     }
   ],

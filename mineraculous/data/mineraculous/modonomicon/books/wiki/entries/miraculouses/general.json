@@ -5,9 +5,6 @@
   "description": "book.mineraculous.wiki.miraculouses.general.description",
   "hide_while_locked": false,
   "icon": {
-    "components": {
-      "mineraculous:miraculous": "mineraculous:ladybug"
-    },
     "item": "mineraculous:miraculous_mask"
   },
   "name": "book.mineraculous.wiki.miraculouses.general.name",
@@ -93,6 +90,17 @@
       "show_title_separator": true,
       "text": "book.mineraculous.wiki.miraculouses.general.toggling_buffs.text",
       "title": "book.mineraculous.wiki.miraculouses.general.toggling_buffs.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.mineraculous.wiki.miraculouses.general.packs.text",
+      "title": "book.mineraculous.wiki.miraculouses.general.packs.title",
       "use_markdown_in_title": false
     }
   ],

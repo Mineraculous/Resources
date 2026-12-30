@@ -1,0 +1,16 @@
+{
+  "values": {
+    "minecraft:end_portal": {
+      "from": {
+        "minecraft:the_end": "minecraft:overworld"
+      },
+      "otherwise": "minecraft:the_end"
+    },
+    "minecraft:nether_portal": {
+      "from": {
+        "minecraft:the_nether": "minecraft:overworld"
+      },
+      "otherwise": "minecraft:the_nether"
+    }
+  }
+}

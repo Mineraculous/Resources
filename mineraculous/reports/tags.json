@@ -1,10 +1,10 @@
 [
-  "mineraculous:miraculous",
-  "minecraft:item",
-  "minecraft:entity_type",
-  "minecraft:banner_pattern",
-  "minecraft:worldgen/biome",
-  "minecraft:block",
   "minecraft:damage_type",
-  "minecraft:fluid"
+  "minecraft:worldgen/biome",
+  "minecraft:data_component_type",
+  "minecraft:entity_type",
+  "minecraft:fluid",
+  "minecraft:item",
+  "minecraft:banner_pattern",
+  "minecraft:block"
 ]

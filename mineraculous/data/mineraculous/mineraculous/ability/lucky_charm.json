@@ -44,7 +44,7 @@
     "primary_particle": {
       "type": "mineraculous:particle",
       "default_value": {
-        "type": "mineraculous:lucky_charm_ladybug"
+        "type": "mineraculous:magic_ladybug"
       }
     },
     "secondary_particle": {

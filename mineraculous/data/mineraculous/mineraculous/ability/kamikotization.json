@@ -5,7 +5,9 @@
         {
           "type": "mineraculous:convert_and_tame",
           "apply_sound": "apply_sound",
-          "conversion": "mineraculous:kamiko"
+          "conversion": "mineraculous:kamiko",
+          "detransformation_animation": "dekamikotization_animation",
+          "transformation_animation": "kamikotization_animation"
         }
       ],
       "conditions": [
@@ -52,6 +54,60 @@
       "type": "mineraculous:sound",
       "default_value": "mineraculous:kamikotization_activate",
       "optional": true
+    },
+    "dekamikotization_animation": {
+      "type": "mineraculous:detransformation_animation",
+      "default_value": {
+        "cover": {
+          "type": "mineraculous:texture",
+          "cover_portion": 0.4,
+          "hold_portion": 0.15,
+          "texture": "mineraculous:textures/entity/kamikotization/goo.png",
+          "veins": "mineraculous:textures/entity/kamikotization/goo_veins.png"
+        },
+        "duration": 60,
+        "edge_appearance": {
+          "type": "mineraculous:goo"
+        },
+        "edge_shape": {
+          "type": "mineraculous:blobs"
+        },
+        "origin": {
+          "type": "mineraculous:source",
+          "fallback": {
+            "type": "mineraculous:body",
+            "height": 1.0
+          }
+        },
+        "spread": {
+          "type": "mineraculous:radial"
+        }
+      }
+    },
+    "kamikotization_animation": {
+      "type": "mineraculous:transformation_animation",
+      "default_value": {
+        "cover": {
+          "type": "mineraculous:texture",
+          "cover_portion": 0.4,
+          "hold_portion": 0.15,
+          "texture": "mineraculous:textures/entity/kamikotization/goo.png",
+          "veins": "mineraculous:textures/entity/kamikotization/goo_veins.png"
+        },
+        "duration": 60,
+        "edge_appearance": {
+          "type": "mineraculous:goo"
+        },
+        "edge_shape": {
+          "type": "mineraculous:blobs"
+        },
+        "origin": {
+          "type": "mineraculous:source"
+        },
+        "spread": {
+          "type": "mineraculous:radial"
+        }
+      }
     },
     "particle": {
       "type": "mineraculous:particle",

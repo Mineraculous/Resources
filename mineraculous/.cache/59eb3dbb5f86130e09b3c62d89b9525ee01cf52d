@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-02T21:02:49.934139583	Loot Tables
+// 1.21.1	2026-12-30T23:40:55.930392498	Loot Tables
 441f72eb1ae6ff86aae63d14046c3a82b05ac189 data/minecraft/loot_table/gameplay/lucky_charm/entity/elder_guardian.json
 2dc521cc45e28f303fe3347ccce8495adb885241 data/minecraft/loot_table/gameplay/lucky_charm/entity/ender_dragon.json
 011c0bb9590bb9204616ce736f21dcacc33d64ce data/minecraft/loot_table/gameplay/lucky_charm/entity/raiders.json
@@ -54,6 +54,4 @@ f1b76a1f10d9034a7ad29d5850a1114de9cb6b8a data/mineraculous/loot_table/blocks/wax
 174ce323a4d32964f76f5c4df41861482c13a8b5 data/mineraculous/loot_table/gameplay/hero_of_the_village/baker_gift.json
 d8408679f9e36e775487b6f70775694ba2b27b18 data/mineraculous/loot_table/gameplay/hero_of_the_village/fromager_gift.json
 863453af7aff5591cfbbcb94865bea02d14a8714 data/mineraculous/loot_table/gameplay/lucky_charm/generic.json
-3b8311f4ef79b845718426fc29232d4fd198554f data/mineraculous/loot_table/gameplay/lucky_charm/miraculous/cat.json
-c4f8947349b2a3e9501e967753e4ff7940605a46 data/mineraculous/loot_table/gameplay/lucky_charm/miraculous/ladybug.json
-2c02b8cfc7e5baaf6dfcb3a60030225a432059d6 reports/loot_tables.json
+a2487c13439377dec6e26f7c4ddaa8cf70a99bbb reports/loot_tables.json
